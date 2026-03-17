@@ -29,6 +29,7 @@ RUN docker-php-ext-configure gd \
 
 # Instalar extensões comuns de legado
 RUN docker-php-ext-install \
+    mysql \
     mysqli \
     pdo \
     pdo_mysql \
