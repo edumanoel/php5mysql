@@ -1,4 +1,5 @@
 .docker/repository/
 src/*
 !src/index.php
+!src/legacy_session_fix.php
 .env
